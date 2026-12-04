@@ -13,8 +13,8 @@ Este repositorio contiene el material completo para desarrollar la ruta de traba
 * **Taller 3 (Modelos No Supervisados - HTML)**
 
 ### 👥 Fase 2: Proyecto Grupal (Actividad 4)
-* **📓 Notebook Grupal en formato HTML (GitHub Pages)
-* **🚀 Aplicación Web Interactiva (Streamlit)
+* **📓 Notebook Grupal en formato HTML (GitHub Pages)**
+* **🚀 Aplicación Web Interactiva (Streamlit)**
 
 ---
 
