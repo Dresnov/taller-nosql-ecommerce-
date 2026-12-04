@@ -8,9 +8,9 @@ Este repositorio contiene el material completo para desarrollar la ruta de traba
 ## 🔗 Enlaces de Entregables (Despliegue Web)
 
 ### 👤 Fase 1: Talleres Individuales
-* **Taller 1 (Consultas NoSQL)
-* **Taller 2 (Modelos Supervisados - HTML)
-* **Taller 3 (Modelos No Supervisados - HTML)
+* **Taller 1 (Consultas NoSQL)**
+* **Taller 2 (Modelos Supervisados - HTML)**
+* **Taller 3 (Modelos No Supervisados - HTML)**
 
 ### 👥 Fase 2: Proyecto Grupal (Actividad 4)
 * **📓 Notebook Grupal en formato HTML (GitHub Pages)
