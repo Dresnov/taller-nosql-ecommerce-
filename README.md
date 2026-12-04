@@ -8,13 +8,13 @@ Este repositorio contiene el material completo para desarrollar la ruta de traba
 ## 🔗 Enlaces de Entregables (Despliegue Web)
 
 ### 👤 Fase 1: Talleres Individuales
-* **Taller 1 (Consultas NoSQL - HTML):** [Ver Notebook / Playground aquí](https://github.io)
-* **Taller 2 (Modelos Supervisados - HTML):** [Ver Notebook aquí](https://github.io) | [Abrir App Streamlit](https://streamlit.app)
-* **Taller 3 (Modelos No Supervisados - HTML):** [Ver Notebook aquí](https://github.io) | [Abrir App Streamlit](https://streamlit.app)
+* **Taller 1 (Consultas NoSQL)
+* **Taller 2 (Modelos Supervisados - HTML)
+* **Taller 3 (Modelos No Supervisados - HTML)
 
 ### 👥 Fase 2: Proyecto Grupal (Actividad 4)
-* **📓 Notebook Grupal en formato HTML (GitHub Pages):** [Ver Notebook aquí](https://github.io)
-* **🚀 Aplicación Web Interactiva (Streamlit):** [Abrir Aplicación aquí](https://streamlit.app)
+* **📓 Notebook Grupal en formato HTML (GitHub Pages)
+* **🚀 Aplicación Web Interactiva (Streamlit)
 
 ---
 
